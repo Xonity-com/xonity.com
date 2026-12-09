@@ -35,16 +35,16 @@ const LINES: Token[][] = [
     { t: ', cls' },
     { t: ': ' },
     { t: '0.05', c: 'tk-num' },
-    { t: ' },' },
+    { t: ' }' },
   ],
-  [{ t: '}' }],
+  [{ t: '};' }],
   [],
   [
     { t: 'await ', c: 'tk-key' },
     { t: 'xonity', c: 'tk-var' },
     { t: '.' },
     { t: 'ship', c: 'tk-fn' },
-    { t: '(platform)' },
+    { t: '(platform);' },
   ],
 ]
 
